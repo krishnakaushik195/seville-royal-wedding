@@ -1,110 +1,164 @@
 ﻿[
     {
-        "key":  "st-marys",
-        "file":  "st-marys.jpg",
-        "title":  "File:St Mary\u0027s Church in Battersea.jpg",
-        "author":  "The Cosmonaut",
-        "license":  "CC BY-SA 2.5 ca",
-        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-        "source":  "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church_in_Battersea.jpg"
-    },
-    {
-        "key":  "power-station",
-        "file":  "power-station.jpg",
-        "title":  "File:Battersea Power Station in London.jpg",
-        "author":  "Gaetan Lee from London, UK",
-        "license":  "CC BY 2.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by/2.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_in_London.jpg"
-    },
-    {
-        "key":  "albert-bridge",
-        "file":  "albert-bridge.jpg",
-        "title":  "File:Albert Bridge London 2020 01.jpg",
-        "author":  "Julian Herzog (Website)",
-        "license":  "CC BY 4.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Albert_Bridge_London_2020_01.jpg"
-    },
-    {
-        "key":  "eaton-square",
-        "file":  "eaton-square.jpg",
-        "title":  "File:1-7 Eaton Square, Belgravia (North Face - 01).jpg",
-        "author":  "Doyle of London",
+        "key":  "hacienda-ibarburu",
+        "file":  "hacienda-ibarburu.jpg",
+        "title":  "File:Hacienda Ibarburu.jpg",
+        "author":  "JFAlcocer",
         "license":  "CC BY-SA 4.0",
         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:1-7_Eaton_Square,_Belgravia_(North_Face_-_01).jpg"
+        "source":  "https://commons.wikimedia.org/wiki/File:Hacienda_Ibarburu.jpg"
     },
     {
-        "key":  "kinnerton",
-        "file":  "kinnerton.jpg",
-        "title":  "File:44 Kinnerton Street, Belgravia, March 2026.jpg",
-        "author":  "No Swan So Fine",
-        "license":  "CC BY-SA 4.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:44_Kinnerton_Street,_Belgravia,_March_2026.jpg"
-    },
-    {
-        "key":  "morris-minor",
-        "file":  "morris-minor.jpg",
-        "title":  "File:Morris Minor 1000 BW 2017-07-16 14-48-11.jpg",
-        "author":  "Berthold Werner",
-        "license":  "CC BY-SA 4.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Morris_Minor_1000_BW_2017-07-16_14-48-11.jpg"
-    },
-    {
-        "key":  "bagpiper",
-        "file":  "bagpiper.jpg",
-        "title":  "File:Bagpiper on Westminster Bridge - 2026-05-16.jpg",
-        "author":  "Martin Pettitt",
-        "license":  "CC BY 4.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Bagpiper_on_Westminster_Bridge_-_2026-05-16.jpg"
-    },
-    {
-        "key":  "maracas",
-        "file":  "maracas.jpg",
-        "title":  "File:Colorful Maracas.JPG",
-        "author":  "Taman Renyah",
+        "key":  "olive-groves",
+        "file":  "olive-groves.jpg",
+        "title":  "File:Olive groves in Andalucia.jpg",
+        "author":  "Wildmountainscene",
         "license":  "CC BY-SA 3.0",
         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Colorful_Maracas.JPG"
+        "source":  "https://commons.wikimedia.org/wiki/File:Olive_groves_in_Andalucia.jpg"
     },
     {
-        "key":  "big-ben",
-        "file":  "big-ben.jpg",
-        "title":  "File:Big Ben at sunset - 2014-10-27 17-30.jpg",
-        "author":  "Colin",
+        "key":  "plaza-espana",
+        "file":  "plaza-espana.jpg",
+        "title":  "File:Plaza de España (Sevilla) - 01.jpg",
+        "author":  "Carlos Delgado",
         "license":  "CC BY-SA 4.0",
         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunset_-_2014-10-27_17-30.jpg"
+        "source":  "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg"
     },
     {
-        "key":  "red-bus",
-        "file":  "red-bus.jpg",
-        "title":  "File:London red bus (15758057982).jpg",
-        "author":  "Moyan Brenn from Italy",
-        "license":  "CC BY 2.0",
-        "licenseUrl":  "https://creativecommons.org/licenses/by/2.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:London_red_bus_(15758057982).jpg"
-    },
-    {
-        "key":  "eiffel",
-        "file":  "eiffel.jpg",
-        "title":  "File:Paris - The Eiffel Tower in spring - 2307.jpg",
-        "author":  "Jorge Royan",
+        "key":  "giralda",
+        "file":  "giralda.jpg",
+        "title":  "File:La Giralda, Seville, Spain - Sep 2009.jpg",
+        "author":  "Diliff",
         "license":  "CC BY-SA 3.0",
         "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+        "source":  "https://commons.wikimedia.org/wiki/File:La_Giralda,_Seville,_Spain_-_Sep_2009.jpg"
     },
     {
-        "key":  "lavender",
-        "file":  "lavender.jpg",
-        "title":  "File:Lavender in Provence, France (51694933161).jpg",
-        "author":  "dronepicr",
+        "key":  "alcazar-crucero",
+        "file":  "alcazar-crucero.jpg",
+        "title":  "File:Real Alcázar. Patio del Crucero.jpg",
+        "author":  "Alberto.Bravo",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Real_Alc%C3%A1zar._Patio_del_Crucero.jpg"
+    },
+    {
+        "key":  "alcazar-damas",
+        "file":  "alcazar-damas.jpg",
+        "title":  "File:JardinLasDamas Alcazar Seville.jpg",
+        "author":  "Martinvl",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:JardinLasDamas_Alcazar_Seville.jpg"
+    },
+    {
+        "key":  "torre-del-oro",
+        "file":  "torre-del-oro.jpg",
+        "title":  "File:Torre del Oro, Guadalquivir, Sevilla.jpg",
+        "author":  "Martinvl",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Torre_del_Oro,_Guadalquivir,_Sevilla.jpg"
+    },
+    {
+        "key":  "guadalquivir-dusk",
+        "file":  "guadalquivir-dusk.jpg",
+        "title":  "File:Sevilla - Guadalquivir at dusk.jpg",
+        "author":  "Benjamin Smith",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Sevilla_-_Guadalquivir_at_dusk.jpg"
+    },
+    {
+        "key":  "naranjos",
+        "file":  "naranjos.jpg",
+        "title":  "File:Orange trees courtyard fountain cathedral Puerta del Perdon Seville Spain.jpg",
+        "author":  "Jebulon",
+        "license":  "CC0",
+        "licenseUrl":  "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source":  "https://commons.wikimedia.org/wiki/File:Orange_trees_courtyard_fountain_cathedral_Puerta_del_Perdon_Seville_Spain.jpg"
+    },
+    {
+        "key":  "catedral-crucero",
+        "file":  "catedral-crucero.jpg",
+        "title":  "File:Crucero, Catedral de Sevilla, Sevilla, España, 2015-12-06, DD 94-96 HDR.JPG",
+        "author":  "Diego Delso",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Crucero,_Catedral_de_Sevilla,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_94-96_HDR.JPG"
+    },
+    {
+        "key":  "casa-pilatos",
+        "file":  "casa-pilatos.jpg",
+        "title":  "File:Patio de la Casa de Pilatos, Sevilla.jpg",
+        "author":  "Jl FilpoC",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Patio_de_la_Casa_de_Pilatos,_Sevilla.jpg"
+    },
+    {
+        "key":  "azulejo-plaza",
+        "file":  "azulejo-plaza.jpg",
+        "title":  "File:PdE Sevilla azulejo Castellón.jpg",
+        "author":  "This file is a work by Takashi kurita.Please, credit this: Álvaro C.E. I would appreciate being notified (acantos30hotmail.com) if you use my work outside Wikimedia More of my work can be found in my personal gallery",
+        "license":  "CC BY-SA 3.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/3.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:PdE_Sevilla_azulejo_Castell%C3%B3n.jpg"
+    },
+    {
+        "key":  "isabel-ii",
+        "file":  "isabel-ii.jpg",
+        "title":  "File:Queen Isabella II of Spain by Franz Xaver Winterhalter, 1852.jpg",
+        "author":  "Franz Xaver Winterhalter",
+        "license":  "Public domain",
+        "licenseUrl":  null,
+        "source":  "https://commons.wikimedia.org/wiki/File:Queen_Isabella_II_of_Spain_by_Franz_Xaver_Winterhalter,_1852.jpg"
+    },
+    {
+        "key":  "maria-cristina",
+        "file":  "maria-cristina.jpg",
+        "title":  "File:Queen Regent Maria Cristina of Spain in court gown.jpg",
+        "author":  "Unknown authorUnknown author",
+        "license":  "Public domain",
+        "licenseUrl":  null,
+        "source":  "https://commons.wikimedia.org/wiki/File:Queen_Regent_Maria_Cristina_of_Spain_in_court_gown.jpg"
+    },
+    {
+        "key":  "maria-teresa",
+        "file":  "maria-teresa.jpg",
+        "title":  "File:María Teresa de Borbón y Fernando de Baviera, con su hijo Luis Alfonso.jpg",
+        "author":  "Kaulak",
+        "license":  "Public domain",
+        "licenseUrl":  null,
+        "source":  "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Teresa_de_Borb%C3%B3n_y_Fernando_de_Baviera,_con_su_hijo_Luis_Alfonso.jpg"
+    },
+    {
+        "key":  "emerald-tiara",
+        "file":  "emerald-tiara.jpg",
+        "title":  "File:Emerald \u0026 Diamond Tiara (4739771202).jpg",
+        "author":  "Ed Uthman from Houston, TX, USA",
         "license":  "CC BY 2.0",
         "licenseUrl":  "https://creativecommons.org/licenses/by/2.0",
-        "source":  "https://commons.wikimedia.org/wiki/File:Lavender_in_Provence,_France_(51694933161).jpg"
+        "source":  "https://commons.wikimedia.org/wiki/File:Emerald_%26_Diamond_Tiara_(4739771202).jpg"
+    },
+    {
+        "key":  "abanico",
+        "file":  "abanico.jpg",
+        "title":  "File:Abanico - Museo del Romanticismo - Madrid 01.jpg",
+        "author":  "Javier Perez Montes",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Abanico_-_Museo_del_Romanticismo_-_Madrid_01.jpg"
+    },
+    {
+        "key":  "bougainvillea",
+        "file":  "bougainvillea.jpg",
+        "title":  "File:Bougainvillea spectabilis Spain.jpg",
+        "author":  "Tirithel",
+        "license":  "CC BY-SA 4.0",
+        "licenseUrl":  "https://creativecommons.org/licenses/by-sa/4.0",
+        "source":  "https://commons.wikimedia.org/wiki/File:Bougainvillea_spectabilis_Spain.jpg"
     }
 ]

@@ -4,483 +4,433 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lily &amp; Felix — The Great Getaway · A London Wedding</title>
-  <meta name="description" content="A cartoon road-trip wedding website concept for Lily Coleman &amp; Felix McCorquodale: St Mary's Church Battersea, bagpipes, a Morris Minor getaway and a wedding breakfast in Belgravia." />
+  <title>Cristina &amp; José — 19 September 2026 · Seville</title>
+  <meta name="description" content="A formal wedding website concept for Cristina Escudero Márquez &amp; José San Martín, married on 19 September 2026 at the Hacienda de San Juan del Hornillo, outside Seville." />
   <meta name="author" content="Kaushik AI Labs" />
-  <meta name="theme-color" content="#d7263d" />
+  <meta name="theme-color" content="#0f3d31" />
   <link rel="author" href="humans.txt" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💚</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;600;800&family=Kalam:wght@700&family=Overpass:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="is-locked">
-  <!-- The cartoon Morris Minor (cloned by script into the intro and the journey bar) -->
-  <template id="carTemplate">
-    <svg class="car" viewBox="0 0 270 130" aria-hidden="true">
-      <g class="car__cans">
-        <path d="M44 90 Q30 104 14 112 M44 92 Q34 112 30 120" fill="none" stroke="#22303f" stroke-width="1.5"/>
-        <rect x="4" y="106" width="14" height="16" rx="2" fill="#c9d3da" stroke="#22303f" stroke-width="2" transform="rotate(-18 11 114)"/>
-        <rect x="22" y="114" width="13" height="14" rx="2" fill="#e6edf1" stroke="#22303f" stroke-width="2" transform="rotate(12 28 121)"/>
-      </g>
-      <g class="car__puffs"><circle class="puff" cx="34" cy="94" r="5"/><circle class="puff" cx="26" cy="90" r="7"/><circle class="puff" cx="16" cy="86" r="9"/></g>
-      <g class="car__body">
-        <path d="M54 94 C46 94 44 86 46 78 C48 68 56 64 68 62 L94 58 C106 34 126 26 152 26 C180 26 196 38 206 58 L234 64 C248 67 254 74 252 84 C251 90 248 94 242 94 Z" fill="#a8d8c8" stroke="#22303f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M64 94 C64 70 112 70 112 94 Z" fill="#8cc4b1" stroke="#22303f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M192 94 C192 70 240 70 240 94 Z" fill="#8cc4b1" stroke="#22303f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M102 58 C112 40 126 34 148 34 L148 58 Z" fill="#cfe8f3" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
-        <path d="M154 34 C174 34 188 42 198 58 L154 58 Z" fill="#cfe8f3" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
-        <path d="M151 60 L151 90" stroke="#22303f" stroke-width="2"/>
-        <rect x="158" y="66" width="12" height="4" rx="2" fill="#22303f"/>
-        <rect x="38" y="86" width="16" height="7" rx="3" fill="#dfe6ea" stroke="#22303f" stroke-width="2"/>
-        <rect x="246" y="84" width="16" height="7" rx="3" fill="#dfe6ea" stroke="#22303f" stroke-width="2"/>
-        <circle cx="242" cy="70" r="6" fill="#fff6c4" stroke="#22303f" stroke-width="2"/>
-        <path d="M152 26 Q196 30 236 66" fill="none" stroke="#ff6fa3" stroke-width="4"/>
-        <path d="M228 58 l10 -8 2 12z M238 60 l12 -2 -6 10z" fill="#ff6fa3" stroke="#22303f" stroke-width="1.5"/>
-      </g>
-      <g class="car__sign" transform="rotate(-5 46 66)">
-        <path d="M58 70 L66 76" stroke="#22303f" stroke-width="1.5"/>
-        <rect x="0" y="54" width="78" height="22" rx="4" fill="#fffdf6" stroke="#22303f" stroke-width="2.5"/>
-        <text class="car__sign-text" x="39" y="69" text-anchor="middle" font-family="Kalam, cursive" font-size="10" font-weight="700" fill="#d7263d">The McCorquodales</text>
-      </g>
-      <g class="wheel" transform="translate(88 96)">
-        <g class="wheel__spin"><circle r="18" fill="#22303f"/><circle r="9" fill="#dfe6ea"/><path d="M-9 0 H9 M0 -9 V9" stroke="#22303f" stroke-width="2"/></g>
-      </g>
-      <g class="wheel" transform="translate(216 96)">
-        <g class="wheel__spin"><circle r="18" fill="#22303f"/><circle r="9" fill="#dfe6ea"/><path d="M-9 0 H9 M0 -9 V9" stroke="#22303f" stroke-width="2"/></g>
-      </g>
-    </svg>
-  </template>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="monogram" viewBox="0 0 160 160">
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M80 148 C36 140 14 104 18 62" />
+          <path d="M80 148 C124 140 146 104 142 62" />
+        </g>
+        <g fill="currentColor">
+          <path d="M22 70 q-10 -4 -10 -14 q10 2 10 14z M20 88 q-11 -2 -13 -12 q11 0 13 12z M24 106 q-11 0 -15 -10 q11 -2 15 10z M32 122 q-10 2 -16 -6 q10 -4 16 6z M44 134 q-8 4 -16 -2 q8 -6 16 2z M58 142 q-6 5 -15 1 q6 -7 15 -1z"/>
+          <path d="M138 70 q10 -4 10 -14 q-10 2 -10 14z M140 88 q11 -2 13 -12 q-11 0 -13 12z M136 106 q11 0 15 -10 q-11 -2 -15 10z M128 122 q10 2 16 -6 q-10 -4 -16 6z M116 134 q8 4 16 -2 q-8 -6 -16 2z M102 142 q6 5 15 1 q-6 -7 -15 -1z"/>
+        </g>
+        <text x="80" y="98" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="54" fill="currentColor">C<tspan font-size="30" dx="-2" dy="-4">&amp;</tspan><tspan dy="4">J</tspan></text>
+        <g fill="#2e8a63" stroke="currentColor" stroke-width="1"><path d="M80 20 l7 9 -7 9 -7 -9z"/><path d="M60 30 l5 6 -5 6 -5 -6z"/><path d="M100 30 l5 6 -5 6 -5 -6z"/></g>
+      </symbol>
+      <pattern id="tilePattern" width="40" height="40" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#fbf7ef"/>
+        <path d="M20 2 L38 20 L20 38 L2 20 Z" fill="none" stroke="#1f4e9c" stroke-width="2"/>
+        <circle cx="20" cy="20" r="6" fill="#c98b2b"/>
+        <path d="M0 0 L8 0 L0 8 Z M40 0 L32 0 L40 8 Z M0 40 L8 40 L0 32 Z M40 40 L32 40 L40 32 Z" fill="#1f4e9c"/>
+      </pattern>
+    </defs>
+  </svg>
 
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-es="Saltar al contenido">Skip to content</a>
 
-  <!-- ===== Intro: start the engine ===== -->
-  <div class="intro" id="intro">
-    <div class="intro__card">
-      <p class="intro__kicker">Battersea · London · October 2026</p>
-      <p class="intro__title">Lily <span>&amp;</span> Felix</p>
-      <p class="intro__sub">present <strong>The Great Getaway</strong></p>
-      <div class="intro__car" id="introCar"></div>
-      <button class="btn btn--red" id="startEngine" type="button">🔑 Start the engine</button>
-      <p class="intro__fine">Sound effects play only when you press a button.</p>
+  <!-- ===== Wrought-iron gate intro ===== -->
+  <div class="gate-intro" id="gateIntro">
+    <div class="gate gate--l" aria-hidden="true"></div>
+    <div class="gate gate--r" aria-hidden="true"></div>
+    <div class="gate-intro__card">
+      <svg class="gate-intro__mono" aria-hidden="true"><use href="#monogram"/></svg>
+      <p class="gate-intro__place">Hacienda de San Juan del Hornillo · Sevilla</p>
+      <p class="gate-intro__names">Cristina <span>&amp;</span> José</p>
+      <p class="gate-intro__date">XIX · IX · MMXXVI</p>
+      <button class="btn btn--gold" id="openGate" type="button" data-es="Abrir la cancela">Open the gates</button>
     </div>
   </div>
 
   <!-- ===== Header ===== -->
   <header class="site-header">
-    <a class="logo" href="#top" aria-label="Lily and Felix, back to the start">L<span>♥</span>F</a>
+    <a class="logo" href="#top" aria-label="Cristina and José, back to top">C <span>&amp;</span> J</a>
     <nav class="nav" aria-label="Main">
-      <a href="#engaged">The News</a>
-      <a href="#church">Church</a>
-      <a href="#getaway">Getaway</a>
-      <a href="#breakfast">Breakfast</a>
-      <a href="#france">France</a>
-      <a href="#invitation">Invitation</a>
-      <a href="#rsvp" class="nav__cta">RSVP</a>
+      <a href="#invitation" data-es="Invitación">Invitation</a>
+      <a href="#tiara" data-es="La Tiara">The Tiara</a>
+      <a href="#day" data-es="El Día">The Day</a>
+      <a href="#seville" data-es="Sevilla">Seville</a>
+      <a href="#travel" data-es="Viaje">Travel</a>
+      <a href="#rsvp" class="nav__cta" data-es="Confirmar">RSVP</a>
     </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
   </header>
 
   <main id="main">
     <!-- ===== Hero ===== -->
     <section class="hero" id="top">
-      <div class="hero__text">
-        <p class="sign sign--blue">⬆ Battersea · St Mary's Church</p>
-        <h1>Lily Coleman<span>&amp;</span>Felix McCorquodale</h1>
-        <p class="hero__lede">A romantic London wedding, a skirl of bagpipes, and a getaway in a Morris Minor. Buckle up.</p>
-        <p class="badges"><span>✅ Married · October 2026</span><span>📍 Battersea &amp; Belgravia, London</span></p>
-        <div class="hero__actions">
-          <a class="btn btn--red" href="#engaged">🚗 Start the journey</a>
-          <button class="btn btn--ghost" id="honk" type="button">📯 Honk!</button>
-        </div>
+      <div class="hero__photo" role="img" aria-label="A historic Andalusian hacienda with ochre-red walls under a deep blue sky, outside Seville"></div>
+      <div class="hero__arch">
+        <svg class="hero__mono" aria-hidden="true"><use href="#monogram"/></svg>
+        <p class="hero__kicker" data-es="Con la bendición de sus familias">With the blessing of their families</p>
+        <h1 class="hero__names">Cristina Escudero Márquez<span class="hero__amp">&amp;</span>José San Martín</h1>
+        <div class="hero__rule" aria-hidden="true"><span></span>✦<span></span></div>
+        <p class="hero__date" data-es="Sábado, 19 de septiembre de 2026">Saturday, 19 September 2026</p>
+        <p class="hero__place">Hacienda de San Juan del Hornillo · Sevilla</p>
+        <p class="hero__married" data-es="✓ Casados · 19 de septiembre de 2026">✓ Married · 19 September 2026</p>
       </div>
-      <div class="scene" aria-hidden="true">
-        <svg class="scene__sky" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe4ff"/><stop offset="1" stop-color="#fff4dc"/></linearGradient>
-          </defs>
-          <rect width="1200" height="380" fill="url(#sky)"/>
-          <g class="cloud cloud--1"><ellipse cx="180" cy="70" rx="60" ry="22" fill="#fff"/><ellipse cx="220" cy="58" rx="40" ry="24" fill="#fff"/></g>
-          <g class="cloud cloud--2"><ellipse cx="760" cy="50" rx="70" ry="22" fill="#fff"/><ellipse cx="800" cy="38" rx="44" ry="24" fill="#fff"/></g>
-          <g class="cloud cloud--3"><ellipse cx="1040" cy="96" rx="50" ry="18" fill="#fff"/></g>
-          <!-- Battersea Power Station -->
-          <g fill="#c9a98c" stroke="#22303f" stroke-width="3">
-            <rect x="60" y="210" width="220" height="110"/>
-            <rect x="70" y="120" width="18" height="100"/><rect x="252" y="120" width="18" height="100"/>
-            <rect x="110" y="140" width="18" height="80"/><rect x="212" y="140" width="18" height="80"/>
-          </g>
-          <g fill="#fff" opacity=".9"><circle class="steam" cx="79" cy="108" r="10"/><circle class="steam" cx="261" cy="108" r="10"/></g>
-          <!-- Albert Bridge -->
-          <g stroke="#22303f" stroke-width="3" fill="none">
-            <path d="M300 290 L620 290" stroke-width="6"/>
-            <rect x="360" y="200" width="20" height="94" fill="#fff3f6"/><rect x="540" y="200" width="20" height="94" fill="#fff3f6"/>
-            <path d="M370 200 L310 290 M370 200 L430 290 M370 200 L450 290 M550 200 L490 290 M550 200 L470 290 M550 200 L610 290" stroke="#ff8fb4" stroke-width="2.5"/>
-            <path d="M362 200 l8 -16 8 16 M542 200 l8 -16 8 16" fill="#ffd166"/>
-          </g>
-          <g class="bulbs"><circle cx="330" cy="285" r="3"/><circle cx="410" cy="285" r="3"/><circle cx="460" cy="285" r="3"/><circle cx="510" cy="285" r="3"/><circle cx="590" cy="285" r="3"/></g>
-          <!-- Big Ben -->
-          <g stroke="#22303f" stroke-width="3">
-            <rect x="680" y="150" width="46" height="170" fill="#e0c27a"/>
-            <path d="M676 150 L703 92 L730 150 Z" fill="#7c8f8a"/>
-            <circle cx="703" cy="176" r="15" fill="#fffdf6"/>
-            <path class="clock-hand" d="M703 176 L703 166" stroke-width="2.5"/>
-            <path d="M703 176 L711 176" stroke-width="2.5"/>
-          </g>
-          <!-- St Mary's Church, Battersea -->
-          <g stroke="#22303f" stroke-width="3">
-            <rect x="880" y="220" width="160" height="100" fill="#d8b48c"/>
-            <rect x="936" y="170" width="48" height="60" fill="#e9cfa8"/>
-            <path d="M936 170 L960 70 L984 170 Z" fill="#3f6b5e"/>
-            <path d="M944 320 L944 278 Q960 260 976 278 L976 320 Z" fill="#7a4a2a"/>
-            <circle cx="960" cy="198" r="9" fill="#fffdf6"/>
-            <path d="M960 70 L960 54 M954 60 L966 60" stroke-width="2.5"/>
-          </g>
-          <!-- bunting -->
-          <path d="M0 22 Q300 70 600 22 Q900 70 1200 22" fill="none" stroke="#22303f" stroke-width="1.5"/>
-          <g class="bunting" stroke="#22303f" stroke-width="1.5">
-            <path d="M60 33 l16 2 -9 18z" fill="#d7263d"/><path d="M140 46 l16 2 -9 18z" fill="#fffdf6"/><path d="M220 54 l16 1 -8 18z" fill="#2b59c3"/><path d="M300 57 l16 0 -8 18z" fill="#d7263d"/><path d="M380 55 l16 -1 -8 18z" fill="#fffdf6"/><path d="M460 49 l16 -2 -7 18z" fill="#2b59c3"/><path d="M540 37 l16 -3 -6 18z" fill="#d7263d"/>
-            <path d="M660 33 l16 2 -9 18z" fill="#fffdf6"/><path d="M740 46 l16 2 -9 18z" fill="#2b59c3"/><path d="M820 54 l16 1 -8 18z" fill="#d7263d"/><path d="M900 57 l16 0 -8 18z" fill="#fffdf6"/><path d="M980 55 l16 -1 -8 18z" fill="#2b59c3"/><path d="M1060 49 l16 -2 -7 18z" fill="#d7263d"/><path d="M1140 37 l16 -3 -6 18z" fill="#fffdf6"/>
-          </g>
-          <!-- road -->
-          <rect y="318" width="1200" height="62" fill="#4a5563"/>
-          <path class="road-dash" d="M0 350 H1200" stroke="#fffdf6" stroke-width="5" stroke-dasharray="34 26"/>
-        </svg>
-        <div class="scene__car" id="heroCar"></div>
-      </div>
+      <p class="hero__caption" data-es="Fotografía: una hacienda andaluza a las afueras de Sevilla (ilustrativa, no el lugar de la boda)">Photograph: an Andalusian hacienda outside Seville (illustrative, not the wedding venue)</p>
     </section>
 
     <!-- ===== Countdown ===== -->
-    <section class="departures" aria-label="Wedding countdown — finished">
-      <p class="departures__label">🚦 Departure in…</p>
+    <section class="countdown-band" aria-label="Wedding countdown — finished">
+      <p class="countdown-band__label" data-es="Faltan…">Until the wedding…</p>
       <div class="countdown" id="countdown">
-        <div><span id="cdDays">000</span><small>days</small></div>
-        <div><span id="cdHours">00</span><small>hrs</small></div>
-        <div><span id="cdMins">00</span><small>mins</small></div>
-        <div><span id="cdSecs">00</span><small>secs</small></div>
+        <div><span id="cdDays">000</span><small data-es="días">days</small></div>
+        <div><span id="cdHours">00</span><small data-es="horas">hours</small></div>
+        <div><span id="cdMins">00</span><small data-es="min">mins</small></div>
+        <div><span id="cdSecs">00</span><small data-es="seg">secs</small></div>
       </div>
-      <p class="departures__done" id="cdDone">And they're off! 🚗💨 Lily &amp; Felix are married.</p>
+      <p class="countdown-band__done" id="cdDone" data-es="¡Vivan los novios! Cristina y José se casaron el 19 de septiembre de 2026.">¡Vivan los novios! Cristina &amp; José were married on 19 September 2026.</p>
     </section>
 
-    <!-- ===== Stop 0: the news ===== -->
-    <section class="stop" id="engaged">
-      <div class="stop__head">
-        <p class="sign sign--green">Mile 0 · The News</p>
-        <h2>“Bish bash bosh.”</h2>
+    <!-- ===== Invitation ===== -->
+    <section class="section section--cal" id="invitation">
+      <div class="section__head">
+        <p class="eyebrow" data-es="Invitación">Invitation</p>
+        <h2 data-es="Tienen el honor de invitarle">Request the Honour</h2>
+        <p data-es="Una invitación grabada, como manda la tradición. Levante el papel de seda.">An engraved invitation, as tradition dictates. Lift the tissue paper to read it.</p>
       </div>
-      <div class="news">
-        <div class="post">
-          <p class="post__date">September 2025 · the engagement announcement</p>
-          <p class="post__text">“WHAT A SUMMER!!! I get to marry my besstttt friendddd.” <span aria-hidden="true">💍</span></p>
-          <p class="post__text post__text--small">“Think it's safe to say our fam don't mess around… <strong>Bish bash bosh.</strong>”</p>
-          <button class="btn btn--yellow" id="bishBash" type="button">💥 Bish! Bash! Bosh!</button>
-          <div class="bursts" id="bursts" aria-hidden="true"><span>BISH!</span><span>BASH!</span><span>BOSH!</span></div>
-        </div>
-        <div class="polaroids">
-          <figure class="polaroid"><img src="images/big-ben.jpg" alt="Big Ben and the Houses of Parliament at sunset with light trails on the bridge" loading="lazy" /><figcaption>London calling</figcaption></figure>
-          <figure class="polaroid"><img src="images/red-bus.jpg" alt="A red London double-decker bus at night among bright lights" loading="lazy" /><figcaption>Big city, big news</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Stop 1: church ===== -->
-    <section class="stop stop--church" id="church">
-      <div class="stop__head">
-        <p class="sign sign--brown">⛪ St Mary's Church, Battersea</p>
-        <h2>“I do.”</h2>
-      </div>
-      <div class="split">
-        <figure class="photo photo--tilt-l"><img src="images/st-marys.jpg" alt="St Mary's Church, Battersea, with its slender spire beside the Thames at golden hour" loading="lazy" /><figcaption>St Mary's Church, on the Thames at Battersea</figcaption></figure>
-        <div class="card">
-          <h3>Look one: the vows</h3>
-          <p>For the ceremony Lily wore an elegant ivory gown with a draped neckline and a billowing, fairytale train — the first of two wedding dresses.</p>
-          <h3>Then — the pipes!</h3>
-          <p>The newlyweds emerged from the church to the sound of bagpipes.</p>
-          <button class="btn btn--blue" id="playPipes" type="button" aria-pressed="false">🎶 Play the pipes</button>
-          <figure class="photo photo--small photo--tilt-r"><img src="images/bagpiper.jpg" alt="A bagpiper in a kilt playing on a London bridge" loading="lazy" /><figcaption>A London piper (illustrative)</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Stop 2: getaway ===== -->
-    <section class="stop stop--getaway" id="getaway">
-      <div class="stop__head">
-        <p class="sign sign--blue">🌉 The Getaway</p>
-        <h2>Hop in, Mr &amp; Mrs!</h2>
-      </div>
-      <div class="split split--flip">
-        <figure class="photo photo--tilt-r"><img src="images/morris-minor.jpg" alt="A classic white Morris Minor 1000 parked on grass" loading="lazy" /><figcaption>A Morris Minor 1000 — the getaway car's model (illustrative)</figcaption></figure>
-        <div class="card">
-          <h3>A Morris Minor, of course</h3>
-          <p>The couple hopped into a classic Morris Minor decorated with a sign reading <strong>“The McCorquodales”</strong>.</p>
-          <p>Make your own getaway sign — it goes on every Morris Minor on this page:</p>
-          <label class="sign-editor" for="signInput">
-            <span>Your sign</span>
-            <input id="signInput" type="text" maxlength="22" value="The McCorquodales" autocomplete="off" />
-          </label>
-          <div class="sign-presets">
-            <button type="button" data-sign="The McCorquodales">The McCorquodales</button>
-            <button type="button" data-sign="Just Married!">Just Married!</button>
-            <button type="button" data-sign="Bish Bash Bosh">Bish Bash Bosh</button>
+      <div class="invite" id="invite">
+        <div class="invite__card">
+          <div class="invite__border">
+            <svg class="invite__mono" aria-hidden="true"><use href="#monogram"/></svg>
+            <p class="invite__line" data-es="Con la alegría de sus familias">Together with their families</p>
+            <p class="invite__names">Cristina Escudero Márquez</p>
+            <p class="invite__and">y</p>
+            <p class="invite__names">José San Martín</p>
+            <p class="invite__line" data-es="tienen el gusto de invitarle a la celebración de su enlace,<br />que tendrá lugar el sábado, diecinueve de septiembre<br />de dos mil veintiséis,">request the pleasure of your company<br />at the celebration of their marriage<br />on Saturday, the nineteenth of September,<br />two thousand and twenty-six,</p>
+            <p class="invite__venue">Hacienda de San Juan del Hornillo</p>
+            <p class="invite__line" data-es="a las afueras de Sevilla.<br />Ceremonia y celebración en la hacienda.">outside Seville.<br />Ceremony and celebration at the estate.</p>
+            <p class="invite__rsvp" data-es="S.R.C.">R.S.V.P.</p>
           </div>
-          <button class="btn btn--red" id="toot" type="button">📯 Toot toot!</button>
         </div>
+        <div class="invite__tissue" aria-hidden="true"><span>C &amp; J</span></div>
       </div>
-      <div class="river">
-        <figure class="photo"><img src="images/albert-bridge.jpg" alt="The pastel-painted Albert Bridge over the Thames on a sunny day" loading="lazy" /><figcaption>Albert Bridge, Battersea</figcaption></figure>
-        <figure class="photo"><img src="images/power-station.jpg" alt="Battersea Power Station with its four white chimneys" loading="lazy" /><figcaption>Battersea Power Station</figcaption></figure>
-        <p class="river__note">Battersea landmarks along the river. The couple's actual route isn't reported — enjoy the scenery.</p>
-      </div>
+      <div class="center"><button class="btn btn--emerald" id="liftTissue" type="button" aria-controls="invite" aria-expanded="false" data-es="Levantar el papel de seda">Lift the tissue</button></div>
     </section>
 
-    <!-- ===== Stop 3: breakfast ===== -->
-    <section class="stop stop--breakfast" id="breakfast">
-      <div class="stop__head">
-        <p class="sign sign--green">🍽 Wild by Tart, Belgravia</p>
-        <h2>The Wedding Breakfast</h2>
+    <!-- ===== The Tiara ===== -->
+    <section class="section section--emerald" id="tiara">
+      <div class="section__head">
+        <p class="eyebrow" data-es="Una joya de familia">A family heirloom</p>
+        <h2 data-es="La Tiara de Flores de Esmeraldas">The Emerald Flower Tiara</h2>
+        <p data-es="Una tiara que pasó de reina a novia durante más de un siglo. Recorra su historia.">A tiara that passed from queen to bride across more than a century. Scroll through its journey.</p>
       </div>
 
-      <div class="split">
-        <div class="doll-card">
-          <svg class="doll" id="doll" viewBox="0 0 200 300" role="img" aria-label="Cartoon bride: ivory gown with a long train">
-            <g class="doll__look doll__look--gown">
-              <path d="M78 112 L122 112 L150 268 Q190 274 196 290 L40 290 Q36 274 50 268 Z" fill="#fffaf0" stroke="#22303f" stroke-width="3" stroke-linejoin="round"/>
-              <path d="M150 268 Q190 274 196 290 L150 290 Z" fill="#f3ead6" stroke="#22303f" stroke-width="2"/>
-              <path d="M84 112 Q100 132 116 112" fill="none" stroke="#22303f" stroke-width="2.5"/>
-              <path d="M70 230 Q100 240 140 226" fill="none" stroke="#e9dcc0" stroke-width="3"/>
+      <div class="tiara-wrap">
+        <div class="tiara-art" aria-hidden="true">
+          <svg viewBox="0 0 400 180" id="tiaraSvg">
+            <defs>
+              <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset=".5" stop-color="#b9b4a8"/><stop offset="1" stop-color="#f7f4ee"/></linearGradient>
+              <radialGradient id="emerald" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9ff0c9"/><stop offset=".45" stop-color="#1f8a5e"/><stop offset="1" stop-color="#0a3d29"/></radialGradient>
+            </defs>
+            <path d="M20 160 Q200 120 380 160" fill="none" stroke="url(#silver)" stroke-width="8"/>
+            <g fill="none" stroke="url(#silver)" stroke-width="5">
+              <path d="M40 152 Q60 110 90 128 Q70 140 60 150"/><path d="M360 152 Q340 110 310 128 Q330 140 340 150"/>
+              <path d="M110 140 Q120 80 160 98 Q140 120 130 140"/><path d="M290 140 Q280 80 240 98 Q260 120 270 140"/>
+              <path d="M170 132 Q175 50 200 40 Q225 50 230 132"/>
             </g>
-            <g class="doll__look doll__look--mini" hidden>
-              <path d="M80 112 L120 112 L132 196 L68 196 Z" fill="#fffdf6" stroke="#22303f" stroke-width="3" stroke-linejoin="round"/>
-              <g class="feathers" fill="#fffdf6" stroke="#b9b1a0" stroke-width="1.2">
-                <ellipse cx="72" cy="196" rx="7" ry="12" transform="rotate(15 72 196)"/><ellipse cx="86" cy="200" rx="7" ry="12"/><ellipse cx="100" cy="201" rx="7" ry="12"/><ellipse cx="114" cy="200" rx="7" ry="12"/><ellipse cx="128" cy="196" rx="7" ry="12" transform="rotate(-15 128 196)"/>
-                <ellipse cx="80" cy="168" rx="6" ry="10"/><ellipse cx="100" cy="170" rx="6" ry="10"/><ellipse cx="120" cy="168" rx="6" ry="10"/>
-              </g>
-              <rect x="82" y="208" width="10" height="56" rx="5" fill="#f2c9a5" stroke="#22303f" stroke-width="2"/>
-              <rect x="108" y="208" width="10" height="56" rx="5" fill="#f2c9a5" stroke="#22303f" stroke-width="2"/>
-              <path d="M76 262 h22 v14 h-22z M102 262 h22 v14 h-22z" fill="#ff6fa3" stroke="#22303f" stroke-width="2.5"/>
-              <path d="M76 276 h22 v8 h-22z M102 276 h22 v8 h-22z" fill="#d94c85" stroke="#22303f" stroke-width="2.5"/>
+            <g fill="#fff" opacity=".9">
+              <circle cx="75" cy="122" r="3"/><circle cx="325" cy="122" r="3"/><circle cx="135" cy="98" r="3"/><circle cx="265" cy="98" r="3"/>
+              <circle cx="186" cy="70" r="3"/><circle cx="214" cy="70" r="3"/><circle cx="200" cy="128" r="3"/>
             </g>
-            <path d="M78 116 Q60 150 64 176" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/>
-            <path d="M122 116 Q140 150 136 176" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/>
-            <rect x="94" y="90" width="12" height="20" fill="#f2c9a5"/>
-            <circle cx="100" cy="70" r="28" fill="#f2c9a5" stroke="#22303f" stroke-width="3"/>
-            <path d="M70 70 Q66 34 100 36 Q136 36 130 72 Q124 50 100 50 Q80 50 70 70 Z" fill="#c98c4e" stroke="#22303f" stroke-width="2.5"/>
-            <path d="M74 66 Q60 100 72 110 M126 66 Q140 100 128 110" fill="none" stroke="#c98c4e" stroke-width="10" stroke-linecap="round"/>
-            <circle cx="90" cy="72" r="3" fill="#22303f"/><circle cx="110" cy="72" r="3" fill="#22303f"/>
-            <path d="M92 84 Q100 90 108 84" fill="none" stroke="#d7263d" stroke-width="2.5" stroke-linecap="round"/>
+            <g class="gems">
+              <ellipse class="gem" data-step="0" cx="70" cy="140" rx="11" ry="13" fill="url(#emerald)"/>
+              <ellipse class="gem" data-step="1" cx="135" cy="118" rx="13" ry="16" fill="url(#emerald)"/>
+              <ellipse class="gem" data-step="2" cx="200" cy="88" rx="18" ry="22" fill="url(#emerald)"/>
+              <ellipse class="gem" data-step="3" cx="265" cy="118" rx="13" ry="16" fill="url(#emerald)"/>
+              <ellipse class="gem" data-step="4" cx="330" cy="140" rx="11" ry="13" fill="url(#emerald)"/>
+            </g>
           </svg>
-          <div class="outfit-toggle" role="group" aria-label="Choose outfit">
-            <button type="button" data-look="gown" aria-pressed="true">Look 1 · Vows</button>
-            <button type="button" data-look="mini" aria-pressed="false">Look 2 · Breakfast</button>
-          </div>
-          <p class="doll-card__caption" id="dollCaption">Ivory, draped neckline, fairytale train.</p>
+          <p class="tiara-art__note" data-es="Ilustración — no es la tiara real">Illustration — not the actual tiara</p>
         </div>
-        <div class="card">
-          <h3>Outfit change!</h3>
-          <p>For the wedding breakfast, Lily changed into a white feathered minidress and statement pink platform heels. Try both looks.</p>
-          <p>The breakfast was held at Wild by Tart in Belgravia — a grand three-course meal for the guests.</p>
-          <div class="menu">
-            <p class="menu__title">Menu</p>
-            <p class="menu__line">A grand three-course meal</p>
-            <p class="menu__line"><span>Star of the show</span>Barbary duck</p>
-            <p class="menu__line"><span>Wedding cake</span>by The Clementine Kitchen</p>
-            <p class="menu__note">Only the highlights were reported — the full menu wasn't published.</p>
-          </div>
-        </div>
+
+        <ol class="timeline" id="timeline">
+          <li class="tl" data-step="0">
+            <img src="images/isabel-ii.jpg" alt="Portrait of Queen Isabella II of Spain in a white gown, by Franz Xaver Winterhalter, 1852" loading="lazy" />
+            <div>
+              <p class="tl__year">1833 – 1868</p>
+              <h3 data-es="Isabel II de España">Queen Isabella II of Spain</h3>
+              <p data-es="Reina desde los tres años. Al partir al exilio en 1868 dejó atrás la mayor parte de sus joyas, pero sus broches de flores de esmeraldas sobrevivieron.">Queen from the age of three. When she went into exile in 1868 she left most of her vast jewellery collection behind — but her emerald flower brooches survived.</p>
+            </div>
+          </li>
+          <li class="tl" data-step="1">
+            <img src="images/maria-cristina.jpg" alt="Photograph of Queen Regent Maria Cristina of Spain in a court gown" loading="lazy" />
+            <div>
+              <p class="tl__year" data-es="Después de 1904">After 1904</p>
+              <h3 data-es="La reina María Cristina">Queen Maria Cristina</h3>
+              <p data-es="Compró los broches y encargó a los Joyeros de la Corona montarlos como tiara.">She bought the brooches and commissioned the Spanish Crown Jewellers to mount them as a tiara.</p>
+            </div>
+          </li>
+          <li class="tl" data-step="2">
+            <img src="images/maria-teresa.jpg" alt="Historic photograph of Infanta María Teresa and Prince Ferdinand of Bavaria with their son" loading="lazy" />
+            <div>
+              <p class="tl__year" data-es="Una boda real">A royal wedding</p>
+              <h3 data-es="La infanta María Teresa">Infanta María Teresa</h3>
+              <p data-es="Regalo de su madre por su boda con el príncipe Fernando de Baviera. Después pasó a su hijo, el infante José Eugenio; su esposa, la condesa de Odiel, la llevó durante décadas — incluso en el baile previo a la boda de la futura reina Sofía.">A gift from her mother for her wedding to Prince Ferdinand of Bavaria. It later passed to her son, Infante José Eugenio; his wife, the Countess of Odiel, wore it for decades — including at the pre-wedding ball of the future Queen Sofía.</p>
+            </div>
+          </li>
+          <li class="tl" data-step="3">
+            <div class="tl__icon" aria-hidden="true">👑</div>
+            <div>
+              <p class="tl__year">1992 · 1995</p>
+              <h3 data-es="La princesa Tessa de Baviera">Princess Tessa of Bavaria</h3>
+              <p data-es="La llevó en el baile de la boda de la infanta Pilar, y la prestó a sus hijas para sus bodas: doña Sonia en 1992 y doña Myrta — la madre de Cristina — en 1995.">She wore it to the wedding ball of Infanta Pilar, and lent it to her daughters for their weddings: Doña Sonia in 1992 and Doña Myrta — Cristina's mother — in 1995.</p>
+            </div>
+          </li>
+          <li class="tl" data-step="4">
+            <div class="tl__icon tl__icon--bride" aria-hidden="true">💍</div>
+            <div>
+              <p class="tl__year">19 · IX · 2026</p>
+              <h3 data-es="Cristina">Cristina</h3>
+              <p data-es="Siguiendo los pasos de su madre y de su tía, Cristina llevó la tiara de esmeraldas en su propia boda en Sevilla.">Following in the footsteps of her mother and her aunt, Cristina wore the emerald tiara for her own wedding in Seville.</p>
+            </div>
+          </li>
+        </ol>
       </div>
 
-      <div class="table-favours">
-        <div class="favour">
-          <h3>Personalised maracas 🪇</h3>
-          <p>Every place setting had personalised maracas. Put your name on a pair and give them a shake.</p>
-          <div class="maracas" id="maracas" aria-hidden="true">
-            <svg class="maraca maraca--l" viewBox="0 0 80 200"><rect x="34" y="96" width="12" height="96" rx="6" fill="#c98c4e" stroke="#22303f" stroke-width="3"/><ellipse cx="40" cy="58" rx="34" ry="48" fill="#ff6fa3" stroke="#22303f" stroke-width="3"/><path d="M10 40 Q40 52 70 40 M8 66 Q40 78 72 66" fill="none" stroke="#ffd166" stroke-width="5"/><text class="maraca__name" x="40" y="58" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="13" fill="#22303f">Lily</text></svg>
-            <svg class="maraca maraca--r" viewBox="0 0 80 200"><rect x="34" y="96" width="12" height="96" rx="6" fill="#c98c4e" stroke="#22303f" stroke-width="3"/><ellipse cx="40" cy="58" rx="34" ry="48" fill="#2b59c3" stroke="#22303f" stroke-width="3"/><path d="M10 40 Q40 52 70 40 M8 66 Q40 78 72 66" fill="none" stroke="#ffd166" stroke-width="5"/><text class="maraca__name" x="40" y="58" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="13" fill="#fffdf6">Felix</text></svg>
-          </div>
-          <label class="sign-editor" for="maracaName"><span>Your name</span><input id="maracaName" type="text" maxlength="12" placeholder="e.g. Sam" autocomplete="off" /></label>
-          <button class="btn btn--yellow" id="shake" type="button">🪇 Shake!</button>
-        </div>
-        <div class="favour">
-          <h3>“happy tears”</h3>
-          <p>Napkins were embroidered with the phrase “happy tears”. Watch the needle go.</p>
-          <div class="napkin" id="napkin">
-            <svg viewBox="0 0 300 160" role="img" aria-label="A napkin embroidered with the words happy tears">
-              <text class="stitch" x="150" y="98" text-anchor="middle" font-family="Kalam, cursive" font-weight="700" font-size="54">happy tears</text>
-            </svg>
-          </div>
-          <button class="btn btn--ghost" id="restitch" type="button">🧵 Stitch it again</button>
-        </div>
+      <figure class="tiara-photo">
+        <img src="images/emerald-tiara.jpg" alt="An emerald and diamond tiara displayed against black velvet in a museum" loading="lazy" />
+        <figcaption data-es="Una tiara de esmeraldas y diamantes en un museo — solo como referencia de estilo, no es la tiara de la familia.">An emerald and diamond tiara in a museum collection — shown for style reference only, not the family's tiara.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== The Day ===== -->
+    <section class="section section--cal" id="day">
+      <div class="section__head">
+        <p class="eyebrow" data-es="Sábado, 19 de septiembre">Saturday, 19 September</p>
+        <h2 data-es="El Día">The Day</h2>
+        <p data-es="Ceremonia y celebración, ambas en la hacienda.">Ceremony and celebration, both on the estate.</p>
       </div>
 
-      <div class="belgravia">
-        <figure class="photo photo--tilt-l"><img src="images/eaton-square.jpg" alt="Elegant brick and stucco townhouses on Eaton Square, Belgravia" loading="lazy" /><figcaption>Eaton Square, Belgravia</figcaption></figure>
-        <figure class="photo photo--tilt-r"><img src="images/kinnerton.jpg" alt="A white-painted mews house on Kinnerton Street, Belgravia" loading="lazy" /><figcaption>A Belgravia mews</figcaption></figure>
-        <figure class="photo photo--tilt-l"><img src="images/maracas.jpg" alt="A basket of colourful painted maracas" loading="lazy" /><figcaption>Maracas, ready to shake (illustrative)</figcaption></figure>
+      <ol class="order">
+        <li class="order__item">
+          <span class="order__num">I</span>
+          <h3 data-es="La Ceremonia">The Ceremony</h3>
+          <p data-es="La novia, con un vestido romántico de escote barco y mangas abullonadas, y la tiara de esmeraldas. El novio, con traje y corbata de lunares.">The bride in a romantic gown with a bateau neckline and puffed sleeves, crowned with the emerald tiara. The groom in a suit and a polka-dot tie.</p>
+        </li>
+        <li class="order__item">
+          <span class="order__num">II</span>
+          <h3 data-es="El Coro de Niños">The Children's Choir</h3>
+          <p data-es="Un coro infantil puso la banda sonora del día.">A children's choir provided the day's soundtrack.</p>
+        </li>
+        <li class="order__item">
+          <span class="order__num">III</span>
+          <h3 data-es="La Canción Portuguesa">The Portuguese Song</h3>
+          <p data-es="Entre las canciones, una en portugués que hizo que la novia se levantara a bailar.">Among the songs, one in Portuguese that brought the bride to her feet to dance.</p>
+        </li>
+        <li class="order__item">
+          <span class="order__num">IV</span>
+          <h3 data-es="La Celebración">The Celebration</h3>
+          <p data-es="«Una celebración llena de amor y emoción, pero también increíblemente divertida», escribió una invitada.">“A celebration full of love and emotion, but also incredibly fun,” as one guest put it.</p>
+        </li>
+      </ol>
+
+      <div class="lunares">
+        <div class="lunares__swatch" id="lunares" aria-hidden="true"></div>
+        <div>
+          <h3 data-es="Lunares">Lunares</h3>
+          <p data-es="El lunar — el punto — es el estampado más andaluz: el del traje de flamenca. Un guiño perfecto en una corbata sevillana. Pase el cursor por el tejido.">Polka dots — <em>lunares</em> in Spanish — are Andalusia's favourite pattern, the signature of the flamenca dress. A perfect nod on a groom's tie in Seville. Move your cursor across the fabric.</p>
+        </div>
       </div>
     </section>
 
-    <!-- ===== Stop 4: France ===== -->
-    <section class="stop stop--france" id="france">
-      <div class="stop__head">
-        <p class="sign sign--france">🗼 Next adventure: France</p>
-        <h2>Bon voyage!</h2>
+    <!-- ===== Seville guide ===== -->
+    <section class="section section--tiles" id="seville">
+      <div class="section__head">
+        <p class="eyebrow" data-es="Para los invitados">For our guests</p>
+        <h2 data-es="Sevilla en un fin de semana">Seville in a Weekend</h2>
+        <p data-es="Lugares que no debe perderse. Seleccione los que quiera visitar para crear su plan.">Places not to miss. Select the ones you'd like to visit to build your own plan.</p>
       </div>
-      <div class="postcard">
-        <div class="postcard__photos">
-          <img src="images/eiffel.jpg" alt="The Eiffel Tower framed by blossoming trees in spring" loading="lazy" />
-          <img src="images/lavender.jpg" alt="Rows of purple lavender under a wide summer sky" loading="lazy" />
-        </div>
-        <div class="postcard__back">
-          <span class="postcard__stamp" aria-hidden="true">✈︎<br />LOVE</span>
-          <p class="postcard__text">Their wedding breakfast table hinted that the couple's “next adventure” would be in France — and soon afterwards came sun-drenched snaps from what looked like a honeymoon. Lily called the whole thing the “best weekend ever”.</p>
-          <p class="postcard__sign">Wish you were here! — L &amp; F</p>
-          <p class="postcard__address">To: Everyone who danced<br />at the wedding breakfast<br />Belgravia, London</p>
-        </div>
+      <div class="places">
+        <article class="place">
+          <img src="images/plaza-espana.jpg" alt="The curved brick-and-tile arcade of Plaza de España in Seville with its canal" loading="lazy" />
+          <div class="place__body">
+            <h3>Plaza de España</h3>
+            <p data-es="Construida para la Exposición Iberoamericana de 1929, con bancos de azulejos dedicados a cada provincia española.">Built for the 1929 Ibero-American Exposition, with tiled alcoves for every Spanish province.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Plaza de España" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
+        <article class="place">
+          <img src="images/giralda.jpg" alt="The Giralda bell tower of Seville Cathedral against a blue sky" loading="lazy" />
+          <div class="place__body">
+            <h3 data-es="La Giralda y la Catedral">The Giralda &amp; Cathedral</h3>
+            <p data-es="El campanario más famoso de Sevilla, sobre una de las mayores catedrales góticas del mundo.">Seville's famous bell tower, rising over one of the largest Gothic cathedrals in the world.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Giralda &amp; Cathedral" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
+        <article class="place">
+          <img src="images/alcazar-crucero.jpg" alt="Arches and a carved doorway in the Patio del Crucero of the Real Alcázar" loading="lazy" />
+          <div class="place__body">
+            <h3>Real Alcázar</h3>
+            <p data-es="Un palacio real aún en uso, con patios mudéjares y jardines llenos de palmeras y naranjos.">A royal palace still in use, with Mudéjar courtyards and gardens of palms and orange trees.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Real Alcázar" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
+        <article class="place">
+          <img src="images/torre-del-oro.jpg" alt="The twelve-sided Torre del Oro beside the Guadalquivir river" loading="lazy" />
+          <div class="place__body">
+            <h3 data-es="Torre del Oro y el Guadalquivir">Torre del Oro &amp; the River</h3>
+            <p data-es="Una torre almohade junto al Guadalquivir — perfecta para un paseo al atardecer.">An Almohad watchtower on the Guadalquivir — ideal for a sunset stroll.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Torre del Oro" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
+        <article class="place">
+          <img src="images/casa-pilatos.jpg" alt="The arcaded courtyard and fountain of the Casa de Pilatos" loading="lazy" />
+          <div class="place__body">
+            <h3>Casa de Pilatos</h3>
+            <p data-es="Un palacio andaluz con uno de los conjuntos de azulejos más bellos de la ciudad.">An Andalusian palace with some of the city's most beautiful tilework.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Casa de Pilatos" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
+        <article class="place">
+          <img src="images/naranjos.jpg" alt="Orange trees and a fountain in the Patio de los Naranjos of Seville Cathedral" loading="lazy" />
+          <div class="place__body">
+            <h3>Patio de los Naranjos</h3>
+            <p data-es="El patio de los naranjos de la catedral, un remanso de sombra y agua.">The cathedral's orange-tree courtyard — shade and water in the heart of the city.</p>
+            <button class="place__add" type="button" aria-pressed="false" data-place="Patio de los Naranjos" data-es="+ Añadir a mi plan">+ Add to my plan</button>
+          </div>
+        </article>
       </div>
+      <aside class="plan-card" aria-live="polite">
+        <p class="plan-card__title" data-es="Mi plan en Sevilla">My Seville plan</p>
+        <ol id="planList"><li class="plan-card__empty" data-es="Aún no ha elegido ningún lugar.">No places chosen yet.</li></ol>
+      </aside>
     </section>
 
-    <!-- ===== Invitation (fold-out map) ===== -->
-    <section class="stop stop--invite" id="invitation">
-      <div class="stop__head">
-        <p class="sign sign--blue">🗺 Your invitation</p>
-        <h2>Unfold the Map</h2>
+    <!-- ===== Travel ===== -->
+    <section class="section section--cal" id="travel">
+      <div class="section__head">
+        <p class="eyebrow" data-es="Información práctica">Practical information</p>
+        <h2 data-es="Viaje y Etiqueta">Travel &amp; Etiquette</h2>
       </div>
-      <div class="map" id="map">
-        <div class="map__panel map__panel--l flap">
-          <div class="flap__in">
-            <p class="map__step">Stop 1</p>
-            <p class="map__title">The Ceremony</p>
-            <p>St Mary's Church<br />Battersea, London</p>
-            <p class="map__icon" aria-hidden="true">⛪🎶</p>
-            <p class="map__small">Exit to bagpipes</p>
-          </div>
-          <div class="flap__out">
-            <p class="map__cover-title">Lily &amp; Felix</p>
-            <p class="map__cover-sub">The Great Getaway · Route map</p>
-            <p class="map__cover-hint">Tap “Unfold the map” ↓</p>
-          </div>
-        </div>
-        <div class="map__panel map__panel--c">
-          <p class="map__small">Together with their families</p>
-          <p class="map__names">Lily Coleman<span>&amp;</span>Felix McCorquodale</p>
-          <p class="map__small">invite you along for the ride as they marry<br />in London, October 2026</p>
-          <svg class="map__route" viewBox="0 0 220 90" aria-hidden="true"><path d="M10 70 C60 10 120 90 210 20" fill="none" stroke="#d7263d" stroke-width="3" stroke-dasharray="6 6"/><circle cx="10" cy="70" r="7" fill="#2b59c3"/><circle cx="210" cy="20" r="7" fill="#1e7b4f"/></svg>
-          <p class="map__small">Dress: ready to dance · Maracas provided</p>
-        </div>
-        <div class="map__panel map__panel--r flap">
-          <div class="flap__in">
-            <p class="map__step">Stop 2</p>
-            <p class="map__title">The Breakfast</p>
-            <p>Wild by Tart<br />Belgravia, London</p>
-            <p class="map__icon" aria-hidden="true">🦆🎂🪇</p>
-            <p class="map__small">Three courses &amp; dancing</p>
-          </div>
-          <div class="flap__out flap__out--plain"></div>
-        </div>
+      <div class="info">
+        <article class="info__card">
+          <h3 data-es="✈︎ Cómo llegar">✈︎ Getting there</h3>
+          <p data-es="Aeropuerto de Sevilla (SVQ), con vuelos nacionales e internacionales, o el AVE de alta velocidad desde Madrid a la estación de Santa Justa.">Seville Airport (SVQ) has domestic and international flights, or take the AVE high-speed train from Madrid to Santa Justa station.</p>
+        </article>
+        <article class="info__card">
+          <h3 data-es="☀︎ El tiempo">☀︎ The weather</h3>
+          <p data-es="Septiembre en Sevilla es cálido, a menudo por encima de los 30 °C por la tarde. Un abanico es tan práctico como elegante.">September in Seville is warm, often above 30 °C in the afternoon. A fan — <em>abanico</em> — is as practical as it is elegant.</p>
+          <img src="images/abanico.jpg" alt="An antique painted Spanish fan displayed open" loading="lazy" />
+        </article>
+        <article class="info__card">
+          <h3 data-es="✦ Etiqueta">✦ Dress</h3>
+          <p data-es="Formal. En esta web de demostración: chaqué o traje oscuro para los caballeros; vestido largo o de cóctel para las señoras. Calzado cómodo para los jardines.">Formal. For this demo: morning coat or dark suit for gentlemen; long or cocktail dress for ladies. Comfortable shoes for the gardens.</p>
+        </article>
       </div>
-      <div class="center"><button class="btn btn--red" id="unfold" type="button" aria-expanded="false" aria-controls="map">🗺 Unfold the map</button></div>
+      <div class="views">
+        <figure><img src="images/guadalquivir-dusk.jpg" alt="The Guadalquivir river at dusk with the Torre del Oro lit up" loading="lazy" /><figcaption data-es="El Guadalquivir al anochecer">The Guadalquivir at dusk</figcaption></figure>
+        <figure><img src="images/olive-groves.jpg" alt="Rows of olive trees across Andalusian farmland" loading="lazy" /><figcaption data-es="Olivares andaluces, camino a la hacienda">Andalusian olive groves on the road out of the city</figcaption></figure>
+        <figure><img src="images/alcazar-damas.jpg" alt="Palm trees in the gardens of the Real Alcázar" loading="lazy" /><figcaption data-es="Jardines del Alcázar">Gardens of the Alcázar</figcaption></figure>
+        <figure><img src="images/catedral-crucero.jpg" alt="The gilded Gothic vaulting of Seville Cathedral's crossing, seen from below" loading="lazy" /><figcaption data-es="Bóvedas de la Catedral">The cathedral's vaults</figcaption></figure>
+        <figure><img src="images/azulejo-plaza.jpg" alt="A painted azulejo tile bench at Plaza de España" loading="lazy" /><figcaption data-es="Azulejos de la Plaza de España">Azulejos at Plaza de España</figcaption></figure>
+        <figure><img src="images/bougainvillea.jpg" alt="Bright magenta bougainvillea flowers" loading="lazy" /><figcaption data-es="Buganvillas en septiembre">Bougainvillea in September</figcaption></figure>
+      </div>
     </section>
 
     <!-- ===== RSVP ===== -->
-    <section class="stop stop--rsvp" id="rsvp">
-      <div class="stop__head">
-        <p class="sign sign--green">🎟 Save a seat</p>
-        <h2>Hop In!</h2>
-        <p class="rsvp-closed">🚗 RSVPs are closed — this car has already left! The form is kept live so you can try it.</p>
+    <section class="section section--emerald" id="rsvp">
+      <div class="section__head">
+        <p class="eyebrow">S.R.C. · R.S.V.P.</p>
+        <h2 data-es="Se ruega confirmación">Kindly Reply</h2>
+        <p class="rsvp-closed" data-es="Las confirmaciones están cerradas — la boda ya se celebró. El formulario sigue activo para que lo pruebe.">Replies are closed — the wedding has taken place. The form is kept live so you can try it.</p>
       </div>
       <form class="rsvp" id="rsvpForm" novalidate>
         <div class="field">
-          <label for="name">Your name</label>
+          <label for="name" data-es="Nombre y apellidos">Full name</label>
           <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameError" />
           <span class="field__error" id="nameError"></span>
         </div>
         <div class="field">
-          <label for="email">Email</label>
+          <label for="email" data-es="Correo electrónico">Email</label>
           <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailError" />
           <span class="field__error" id="emailError"></span>
         </div>
         <fieldset class="field">
-          <legend>Coming along?</legend>
-          <label class="choice"><input type="radio" name="attend" value="yes" checked /> <span>Wouldn't miss it!</span></label>
-          <label class="choice"><input type="radio" name="attend" value="no" /> <span>Sadly can't make it</span></label>
+          <legend data-es="Respuesta">Reply</legend>
+          <label class="choice"><input type="radio" name="attend" value="yes" checked /> <span data-es="Acepta con mucho gusto">Accepts with pleasure</span></label>
+          <label class="choice"><input type="radio" name="attend" value="no" /> <span data-es="Declina con pesar">Declines with regret</span></label>
         </fieldset>
-        <fieldset class="field" id="vehicleField">
-          <legend>Choose your getaway vehicle</legend>
-          <div class="vehicles">
-            <label><input type="radio" name="vehicle" value="morris" checked /><span>🚗<b>Morris Minor</b></span></label>
-            <label><input type="radio" name="vehicle" value="bus" /><span>🚌<b>Red bus</b></span></label>
-            <label><input type="radio" name="vehicle" value="cab" /><span>🚕<b>Black cab</b></span></label>
-            <label><input type="radio" name="vehicle" value="bike" /><span>🚲<b>Bicycle</b></span></label>
-          </div>
-        </fieldset>
-        <div class="field">
-          <label for="song">One song for the dance floor</label>
-          <input id="song" name="song" type="text" />
+        <div class="field" id="guestsField">
+          <label for="guests" data-es="Número de asistentes">Number attending</label>
+          <select id="guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
         </div>
-        <button class="btn btn--red" type="submit">🎟 Save my seat</button>
-        <p class="rsvp__note">Design demo: replies are not sent anywhere.</p>
+        <div class="field">
+          <label for="diet" data-es="Alergias o preferencias">Dietary requirements</label>
+          <input id="diet" name="diet" type="text" />
+        </div>
+        <button class="btn btn--gold" type="submit" data-es="Enviar respuesta">Send reply</button>
+        <p class="rsvp__note" data-es="Web de demostración: las respuestas no se envían.">Design demo: replies are not sent anywhere.</p>
       </form>
       <div class="rsvp-thanks" id="rsvpThanks" hidden tabindex="-1">
-        <div class="boarding">
-          <div class="boarding__main">
-            <p class="boarding__label">Boarding pass · The Great Getaway</p>
-            <p class="boarding__name" id="passName"></p>
-            <p class="boarding__route">St Mary's, Battersea → Belgravia</p>
-            <p id="passMsg"></p>
-          </div>
-          <div class="boarding__stub"><span id="passVehicle">🚗</span><small>Seat</small><b id="passSeat">1A</b></div>
-        </div>
-        <button class="btn btn--ghost" id="rsvpAgain" type="button">Change my reply</button>
+        <svg class="rsvp-thanks__mono" aria-hidden="true"><use href="#monogram"/></svg>
+        <p class="rsvp-thanks__title" id="thanksTitle"></p>
+        <p id="thanksMsg"></p>
+        <button class="btn btn--ghost" id="rsvpAgain" type="button" data-es="Modificar respuesta">Change reply</button>
       </div>
     </section>
 
     <!-- ===== Credits ===== -->
-    <section class="stop stop--credits">
+    <section class="section section--credits">
       <details class="credits">
-        <summary>📸 Photo credits &amp; sources</summary>
-        <p>Photographs are from Wikimedia Commons, used under the licences listed and resized for the web. They show London and France landmarks and are illustrative — no photograph of the couple, the actual car or the venues on the day is reproduced. Cartoon artwork is original. <a href="https://www.tatler.com/article/felix-mccorquodale-and-lily-coleman-tie-the-knot-surrounded-by-loved-ones-including-annabel-croft-and-honour-wainwright" target="_blank" rel="noopener">Read the original report in Tatler</a>.</p>
+        <summary data-es="📸 Créditos fotográficos y fuentes">📸 Photo credits &amp; sources</summary>
+        <p>Photographs and portraits are from Wikimedia Commons, used under the licences listed and resized for the web. Illustrations are original. No photograph of the actual venue, couple or tiara is reproduced — the wedding images in the original report were shared on social media by a guest. <a href="https://www.tatler.com/article/king-felipe-of-spains-goddaughter-wears-an-heirloom-tiara-for-her-fairytale-wedding-in-seville" target="_blank" rel="noopener">Read the original report in Tatler</a>.</p>
         <ul>
-          <li><a href="https://commons.wikimedia.org/wiki/File:St_Mary%27s_Church_in_Battersea.jpg" target="_blank" rel="noopener">St Mary's Church in Battersea</a> — The Cosmonaut, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en" target="_blank" rel="noopener">CC BY-SA 2.5 CA</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_in_London.jpg" target="_blank" rel="noopener">Battersea Power Station in London</a> — Gaetan Lee, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Albert_Bridge_London_2020_01.jpg" target="_blank" rel="noopener">Albert Bridge London 2020</a> — Julian Herzog, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:1-7_Eaton_Square,_Belgravia_(North_Face_-_01).jpg" target="_blank" rel="noopener">1–7 Eaton Square, Belgravia</a> — Doyle of London, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:44_Kinnerton_Street,_Belgravia,_March_2026.jpg" target="_blank" rel="noopener">44 Kinnerton Street, Belgravia</a> — No Swan So Fine, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Morris_Minor_1000_BW_2017-07-16_14-48-11.jpg" target="_blank" rel="noopener">Morris Minor 1000</a> — Berthold Werner, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Bagpiper_on_Westminster_Bridge_-_2026-05-16.jpg" target="_blank" rel="noopener">Bagpiper on Westminster Bridge</a> — Martin Pettitt, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Colorful_Maracas.JPG" target="_blank" rel="noopener">Colorful Maracas</a> — Taman Renyah, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunset_-_2014-10-27_17-30.jpg" target="_blank" rel="noopener">Big Ben at sunset</a> — Colin, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:London_red_bus_(15758057982).jpg" target="_blank" rel="noopener">London red bus</a> — Moyan Brenn, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg" target="_blank" rel="noopener">The Eiffel Tower in spring</a> — Jorge Royan, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Lavender_in_Provence,_France_(51694933161).jpg" target="_blank" rel="noopener">Lavender in Provence</a> — dronepicr, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Hacienda_Ibarburu.jpg" target="_blank" rel="noopener">Hacienda Ibarburu</a> — JFAlcocer, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Olive_groves_in_Andalucia.jpg" target="_blank" rel="noopener">Olive groves in Andalucia</a> — Wildmountainscene, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg" target="_blank" rel="noopener">Plaza de Espa&#241;a (Sevilla) - 01</a> — Carlos Delgado, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:La_Giralda,_Seville,_Spain_-_Sep_2009.jpg" target="_blank" rel="noopener">La Giralda, Seville, Spain - Sep 2009</a> — Diliff, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Real_Alc%C3%A1zar._Patio_del_Crucero.jpg" target="_blank" rel="noopener">Real Alc&#225;zar. Patio del Crucero</a> — Alberto.Bravo, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:JardinLasDamas_Alcazar_Seville.jpg" target="_blank" rel="noopener">JardinLasDamas Alcazar Seville</a> — Martinvl, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Torre_del_Oro,_Guadalquivir,_Sevilla.jpg" target="_blank" rel="noopener">Torre del Oro, Guadalquivir, Sevilla</a> — Martinvl, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Sevilla_-_Guadalquivir_at_dusk.jpg" target="_blank" rel="noopener">Sevilla - Guadalquivir at dusk</a> — Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Orange_trees_courtyard_fountain_cathedral_Puerta_del_Perdon_Seville_Spain.jpg" target="_blank" rel="noopener">Orange trees courtyard fountain cathedral Puerta del Perdon Seville Spain</a> — Jebulon, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Crucero,_Catedral_de_Sevilla,_Sevilla,_Espa%C3%B1a,_2015-12-06,_DD_94-96_HDR.JPG" target="_blank" rel="noopener">Crucero, Catedral de Sevilla, Sevilla, Espa&#241;a, 2015-12-06, DD 94-96 HDR</a> — Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Patio_de_la_Casa_de_Pilatos,_Sevilla.jpg" target="_blank" rel="noopener">Patio de la Casa de Pilatos, Sevilla</a> — Jl FilpoC, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:PdE_Sevilla_azulejo_Castell%C3%B3n.jpg" target="_blank" rel="noopener">PdE Sevilla azulejo Castell&#243;n</a> — Takashi Kurita, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Queen_Isabella_II_of_Spain_by_Franz_Xaver_Winterhalter,_1852.jpg" target="_blank" rel="noopener">Queen Isabella II of Spain by Franz Xaver Winterhalter, 1852</a> — Franz Xaver Winterhalter, Public domain</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Queen_Regent_Maria_Cristina_of_Spain_in_court_gown.jpg" target="_blank" rel="noopener">Queen Regent Maria Cristina of Spain in court gown</a> — Unknown photographer, Public domain</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Teresa_de_Borb%C3%B3n_y_Fernando_de_Baviera,_con_su_hijo_Luis_Alfonso.jpg" target="_blank" rel="noopener">Mar&#237;a Teresa de Borb&#243;n y Fernando de Baviera, con su hijo Luis Alfonso</a> — Kaulak, Public domain</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Emerald_%26_Diamond_Tiara_(4739771202).jpg" target="_blank" rel="noopener">Emerald &amp; Diamond Tiara (4739771202)</a> — Ed Uthman from Houston, TX, USA, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Abanico_-_Museo_del_Romanticismo_-_Madrid_01.jpg" target="_blank" rel="noopener">Abanico - Museo del Romanticismo - Madrid 01</a> — Javier Perez Montes, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bougainvillea_spectabilis_Spain.jpg" target="_blank" rel="noopener">Bougainvillea spectabilis Spain</a> — Tirithel, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
         </ul>
       </details>
     </section>
   </main>
 
-  <!-- ===== Journey bar ===== -->
-  <nav class="journey" id="journey" aria-label="Journey progress">
-    <div class="journey__road">
-      <button class="journey__stop" type="button" data-target="church" style="--at:4%">⛪<span>Church</span></button>
-      <button class="journey__stop" type="button" data-target="getaway" style="--at:36%">🌉<span>Getaway</span></button>
-      <button class="journey__stop" type="button" data-target="breakfast" style="--at:66%">🍽<span>Belgravia</span></button>
-      <button class="journey__stop" type="button" data-target="france" style="--at:96%">🗼<span>France</span></button>
-      <div class="journey__car" id="journeyCar" aria-hidden="true"></div>
-    </div>
-  </nav>
-
   <!-- ===== Footer ===== -->
   <footer class="site-footer">
     <div class="site-footer__top">
-      <p class="site-footer__names">Lily <span>&amp;</span> Felix</p>
-      <p>The Great Getaway · Battersea → Belgravia → France</p>
+      <svg class="site-footer__mono" aria-hidden="true"><use href="#monogram"/></svg>
+      <p class="site-footer__names">Cristina <span>&amp;</span> José</p>
+      <p>19 · IX · MMXXVI · Sevilla</p>
     </div>
     <p class="site-footer__disclaimer">
-      Design concept inspired by the wedding of Lily Coleman &amp; Felix McCorquodale as reported by
-      <a href="https://www.tatler.com/article/felix-mccorquodale-and-lily-coleman-tie-the-knot-surrounded-by-loved-ones-including-annabel-croft-and-honour-wainwright" target="_blank" rel="noopener">Tatler (13 October 2026)</a>.
-      Not affiliated with or endorsed by the couple or their families. Cartoons, invitation wording and games are illustrative.
+      Design concept inspired by the wedding of Cristina Escudero Márquez &amp; José San Martín as reported by
+      <a href="https://www.tatler.com/article/king-felipe-of-spains-goddaughter-wears-an-heirloom-tiara-for-her-fairytale-wedding-in-seville" target="_blank" rel="noopener">Tatler (22 September 2026)</a>.
+      Not affiliated with or endorsed by the couple or their families. Invitation wording, dress code and guest guide are illustrative.
     </p>
     <div class="site-footer__bottom">
       <p>© 2026 Wedding website demo.</p>
-      <a href="https://www.kaushikailabs.com/?utm_source=lily-and-felix-london-demo&utm_medium=footer-credit&utm_campaign=client-sites"
+      <a href="https://www.kaushikailabs.com/?utm_source=cristina-and-jose-seville-demo&utm_medium=footer-credit&utm_campaign=client-sites"
          target="_blank" rel="noopener"
          aria-label="Designed and developed by Kaushik AI Labs (opens in a new tab)"
          style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;line-height:1;color:rgba(255,255,255,.6);text-decoration:none;white-space:nowrap">
